@@ -77,6 +77,7 @@ public class Arm extends SubsystemBase{
                     //asteptam
                 }
                 setClawPosition(clawOpen);
+                setClawPosition(clawClosed);
                 break;
             case DEPOZIT:
                 setArmTarget(armPosUp);
